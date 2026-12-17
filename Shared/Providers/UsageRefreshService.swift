@@ -45,11 +45,6 @@ actor UsageRefreshService {
             AppSettings.save(settings)
         }
 
-        if let cli = GrokCLIAuth.loadCLICredential(),
-           cli.expiresAt.map({ $0 > .now }) ?? true {
-            _ = SessionStore.saveBearer(cli.token)
-        }
-
         guard let snapshot = UsageCache.load() else { return }
         let isSamplePhase = snapshot.phase == .mock
         let isBuiltInSample = snapshot.usage.map(WeeklyUsage.isBuiltInSample) == true

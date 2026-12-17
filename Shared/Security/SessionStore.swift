@@ -1,8 +1,9 @@
 import Foundation
 import Security
 
-/// Session cookies and an optional bearer token, stored in the Keychain.
-/// Cookies are sent only to an endpoint whose host matches the cookie domain.
+/// Optional bearer override + legacy cookie jar in the Keychain.
+/// The primary live auth path is `~/.grok/auth.json` (see `GrokCLIAuth`) — avoid Keychain
+/// writes on every refresh so macOS does not re-prompt for the login keychain password.
 enum SessionStore {
     private static let service = "com.grokusage.session"
     private static let cookieAccount = "cookies"
@@ -64,7 +65,10 @@ enum SessionStore {
     static func saveBearer(_ token: String) -> Bool {
         let trimmed = token.trimmingCharacters(in: .whitespacesAndNewlines)
         if trimmed.isEmpty {
-            delete(account: bearerAccount)
+            return deleteIfPresent(account: bearerAccount)
+        }
+        // Skip no-op writes — SecItemUpdate/Add otherwise re-prompts on every refresh/keystroke.
+        if loadBearer() == trimmed {
             return true
         }
         guard let data = trimmed.data(using: .utf8) else { return false }
@@ -80,8 +84,8 @@ enum SessionStore {
     }
 
     static func clear() {
-        delete(account: cookieAccount)
-        delete(account: bearerAccount)
+        _ = deleteIfPresent(account: cookieAccount)
+        _ = deleteIfPresent(account: bearerAccount)
     }
 
     private static func makeCookie(_ item: StoredCookie) -> HTTPCookie? {
@@ -109,58 +113,77 @@ enum SessionStore {
         return host == domain || host.hasSuffix("." + domain)
     }
 
-    private static func baseQuery(account: String) -> [String: Any] {
-        [
+    private static func baseQuery(account: String, includeAccessGroup: Bool) -> [String: Any] {
+        var query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: service,
             kSecAttrAccount as String: account
         ]
+        if includeAccessGroup, let accessGroup {
+            query[kSecAttrAccessGroup as String] = accessGroup
+        }
+        return query
     }
 
+    /// One lookup path at a time. Trying access-group then non-group doubles Keychain prompts.
     private static func write(_ data: Data, account: String) -> Bool {
-        delete(account: account)
-        var query = baseQuery(account: account)
-        query[kSecValueData as String] = data
-        query[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlock
-        if let accessGroup {
-            query[kSecAttrAccessGroup as String] = accessGroup
-            if SecItemAdd(query as CFDictionary, nil) == errSecSuccess {
-                return true
-            }
-            query.removeValue(forKey: kSecAttrAccessGroup as String)
+        let useGroup = accessGroup != nil
+        if update(data, account: account, includeAccessGroup: useGroup) {
+            return true
         }
+        if useGroup, update(data, account: account, includeAccessGroup: false) {
+            return true
+        }
+        return add(data, account: account, includeAccessGroup: useGroup)
+            || (useGroup && add(data, account: account, includeAccessGroup: false))
+    }
+
+    private static func update(_ data: Data, account: String, includeAccessGroup: Bool) -> Bool {
+        let query = baseQuery(account: account, includeAccessGroup: includeAccessGroup)
+        let attributes: [String: Any] = [kSecValueData as String: data]
+        let status = SecItemUpdate(query as CFDictionary, attributes as CFDictionary)
+        return status == errSecSuccess
+    }
+
+    private static func add(_ data: Data, account: String, includeAccessGroup: Bool) -> Bool {
+        var query = baseQuery(account: account, includeAccessGroup: includeAccessGroup)
+        query[kSecValueData as String] = data
+        query[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
         return SecItemAdd(query as CFDictionary, nil) == errSecSuccess
     }
 
     private static func read(account: String) -> Data? {
-        var query = baseQuery(account: account)
-        query[kSecReturnData as String] = true
-        query[kSecMatchLimit as String] = kSecMatchLimitOne
-        if let accessGroup {
-            query[kSecAttrAccessGroup as String] = accessGroup
-            if let data = copyMatching(query) {
-                return data
-            }
-            query.removeValue(forKey: kSecAttrAccessGroup as String)
+        let useGroup = accessGroup != nil
+        if let data = copyMatching(account: account, includeAccessGroup: useGroup) {
+            return data
         }
-        return copyMatching(query)
+        if useGroup {
+            return copyMatching(account: account, includeAccessGroup: false)
+        }
+        return nil
     }
 
-    private static func copyMatching(_ query: [String: Any]) -> Data? {
+    private static func copyMatching(account: String, includeAccessGroup: Bool) -> Data? {
+        var query = baseQuery(account: account, includeAccessGroup: includeAccessGroup)
+        query[kSecReturnData as String] = true
+        query[kSecMatchLimit as String] = kSecMatchLimitOne
         var item: CFTypeRef?
         let status = SecItemCopyMatching(query as CFDictionary, &item)
         guard status == errSecSuccess else { return nil }
         return item as? Data
     }
 
-    private static func delete(account: String) {
-        var query = baseQuery(account: account)
-        if let accessGroup {
-            query[kSecAttrAccessGroup as String] = accessGroup
-            SecItemDelete(query as CFDictionary)
-            query.removeValue(forKey: kSecAttrAccessGroup as String)
+    @discardableResult
+    private static func deleteIfPresent(account: String) -> Bool {
+        // Only delete when something exists — avoid empty delete prompts.
+        guard read(account: account) != nil else { return true }
+        let useGroup = accessGroup != nil
+        var ok = false
+        if useGroup {
+            ok = SecItemDelete(baseQuery(account: account, includeAccessGroup: true) as CFDictionary) == errSecSuccess || ok
         }
-        SecItemDelete(query as CFDictionary)
+        ok = SecItemDelete(baseQuery(account: account, includeAccessGroup: false) as CFDictionary) == errSecSuccess || ok
+        return ok
     }
 
     private static let accessGroup: String? = {

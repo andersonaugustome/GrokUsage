@@ -68,17 +68,22 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    SecureField("Bearer token", text: $bearer, prompt: Text("Optional — usually filled by grok login"))
+                    SecureField("Bearer token", text: $bearer, prompt: Text("Optional override — leave empty if using grok login"))
                         .textFieldStyle(.roundedBorder)
-                        .onChange(of: bearer) { _, newValue in
-                            _ = SessionStore.saveBearer(newValue)
-                        }
 
                     HStack {
                         Button("Copy `grok login`") {
                             NSPasteboard.general.clearContents()
                             NSPasteboard.general.setString("grok login", forType: .string)
                             sessionNote = "Copied. Run it in Terminal, then Refresh Now."
+                        }
+                        Button("Save Token") {
+                            let ok = SessionStore.saveBearer(bearer)
+                            sessionNote = ok
+                                ? (bearer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                                    ? "Bearer removed from Keychain."
+                                    : "Bearer saved. Click Refresh Now.")
+                                : "Could not write the bearer to the Keychain."
                         }
                         Button("Clear Token") { clearSession() }
                         Spacer()
@@ -95,7 +100,7 @@ struct SettingsView: View {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(sessionNote ?? GrokCLIAuth.statusLine())
                         Text(sharingSummary)
-                        Text("Only live SuperGrok usage is shown. Auth comes from ~/.grok/auth.json after `grok login`.")
+                        Text("Auth normally comes from ~/.grok/auth.json after `grok login` — no Keychain prompt. Only use Save Token for a manual override.")
                     }
                 }
 
@@ -150,6 +155,7 @@ struct SettingsView: View {
 
     private func clearSession() {
         SessionStore.clear()
+        CredentialCache.clear()
         bearer = ""
         sessionNote = GrokCLIAuth.statusLine()
     }

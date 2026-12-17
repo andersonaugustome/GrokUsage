@@ -30,6 +30,8 @@
 		5AD4AC0FFA4942127682457A /* GrokUsage/ViewModels/UsageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 954490E1CC9646AEFAB70F77 /* GrokUsage/ViewModels/UsageViewModel.swift */; };
 		5F9C6E92F9F14ECBC1CF97B1 /* Shared/Models/AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB40D85715BA02456E94AAE /* Shared/Models/AppSettings.swift */; };
 		65C89518A8135F8D7BFE538F /* Shared/Security/SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CE001BD933E1B6B947B14EE /* Shared/Security/SessionStore.swift */; };
+		57F8045AEB1D8CCA819DC420 /* Shared/Security/CredentialCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221034BAAB82A07E2CA9FFB0 /* Shared/Security/CredentialCache.swift */; };
+		C19FE47A7166E5894DB274C0 /* Shared/Security/CredentialCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221034BAAB82A07E2CA9FFB0 /* Shared/Security/CredentialCache.swift */; };
 		6D233B2225F3508C6F891F40 /* Shared/Theme/GlassChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B8622EF959790E8C653171 /* Shared/Theme/GlassChrome.swift */; };
 		6FCCA6B0CA06A1C6E6336B45 /* Shared/Providers/UsageRefreshService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D550C1A7E9AC33C511666BE5 /* Shared/Providers/UsageRefreshService.swift */; };
 		758AF089E2852BCCC15BA0A8 /* Shared/Models/WeeklyUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2FEDEFA65239430D102AD1 /* Shared/Models/WeeklyUsage.swift */; };
@@ -101,6 +103,7 @@
 		4F2FEDEFA65239430D102AD1 /* Shared/Models/WeeklyUsage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Models/WeeklyUsage.swift; sourceTree = "<group>"; };
 		57472CF30F6D7A084D318FA7 /* Shared/Providers/UsageProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Providers/UsageProvider.swift; sourceTree = "<group>"; };
 		5CE001BD933E1B6B947B14EE /* Shared/Security/SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Security/SessionStore.swift; sourceTree = "<group>"; };
+		221034BAAB82A07E2CA9FFB0 /* Shared/Security/CredentialCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Security/CredentialCache.swift; sourceTree = "<group>"; };
 		5D5137F64F0277C26B322DDE /* GrokUsageWidget/GrokUsageWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsageWidget/GrokUsageWidgetBundle.swift; sourceTree = "<group>"; };
 		620DCFC112CB6E5F976479EA /* GrokUsage/Settings/SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsage/Settings/SignInView.swift; sourceTree = "<group>"; };
 		6A604D94935C10EF5E801F16 /* Shared/Intents/RefreshUsageIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Intents/RefreshUsageIntent.swift; sourceTree = "<group>"; };
@@ -267,6 +270,7 @@
 			isa = PBXGroup;
 			children = (
 				5CE001BD933E1B6B947B14EE /* Shared/Security/SessionStore.swift */,
+				221034BAAB82A07E2CA9FFB0 /* Shared/Security/CredentialCache.swift */,
 			);
 			name = Security;
 			sourceTree = "<group>";
@@ -427,6 +431,7 @@
 				7D4C63CBDD07F7CB57524B7D /* Shared/Providers/UsageProvider.swift in Sources */,
 				1AF3506CDF5D75F557851FD4 /* Shared/Providers/UsageRefreshService.swift in Sources */,
 				9BF14947A6F0C04462286D98 /* Shared/Security/SessionStore.swift in Sources */,
+				C19FE47A7166E5894DB274C0 /* Shared/Security/CredentialCache.swift in Sources */,
 				D5073452D093DDAA1CB4B3BC /* Shared/Support/AppGroup.swift in Sources */,
 				6D233B2225F3508C6F891F40 /* Shared/Theme/GlassChrome.swift in Sources */,
 				02362770EA863E0BB33B14C3 /* Shared/Theme/UsagePalette.swift in Sources */,
@@ -457,6 +462,7 @@
 				4BAFBA8BCC972D8652FDD300 /* Shared/Providers/UsageProvider.swift in Sources */,
 				6FCCA6B0CA06A1C6E6336B45 /* Shared/Providers/UsageRefreshService.swift in Sources */,
 				65C89518A8135F8D7BFE538F /* Shared/Security/SessionStore.swift in Sources */,
+				57F8045AEB1D8CCA819DC420 /* Shared/Security/CredentialCache.swift in Sources */,
 				7BB4B90A6DE706D06984F4E5 /* Shared/Support/AppGroup.swift in Sources */,
 				BC1804736DCB82E03E59F17F /* Shared/Theme/GlassChrome.swift in Sources */,
 				509085A9D5174A04566CAB47 /* Shared/Theme/UsagePalette.swift in Sources */,

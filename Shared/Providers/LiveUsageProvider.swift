@@ -48,10 +48,7 @@ struct LiveUsageProvider: UsageProvider {
             throw UsageProviderError.httpStatus(http.statusCode)
         }
 
-        let usage = try UsageDecoder.decodeGrokBilling(data)
-        // Keep a Keychain copy so the widget can refresh without re-reading the file.
-        _ = SessionStore.saveBearer(credential.token)
-        return usage
+        return try UsageDecoder.decodeGrokBilling(data)
     }
 }
 
@@ -85,11 +82,16 @@ enum GrokCLIAuth {
     }
 
     static func loadCredential() -> Credential? {
+        // 1) ~/.grok/auth.json (menu bar app, unsandboxed)
         if let cli = loadCLICredential() {
-            if cli.expiresAt.map({ $0 > .now }) ?? true {
-                return cli
-            }
+            CredentialCache.save(cli)
+            return cli
         }
+        // 2) App Group cache (widget + sandbox fallback)
+        if let cached = CredentialCache.load() {
+            return cached
+        }
+        // 3) Optional Keychain override from Settings → Save Token
         if let pasted = SessionStore.loadBearer() {
             return Credential(
                 token: pasted,
@@ -99,7 +101,7 @@ enum GrokCLIAuth {
                 source: "Bearer token in Settings"
             )
         }
-        return loadCLICredential()
+        return nil
     }
 
     static func loadCLICredential() -> Credential? {
@@ -118,7 +120,7 @@ enum GrokCLIAuth {
     }
 
     static func statusLine() -> String {
-        if let credential = loadCLICredential() {
+        if let credential = loadCLICredential() ?? CredentialCache.load() {
             let who = credential.email ?? "signed in"
             if let expiresAt = credential.expiresAt, expiresAt < .now {
                 return "Grok CLI login expired for \(who). Run grok login in Terminal."
