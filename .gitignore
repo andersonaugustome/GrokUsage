@@ -1,0 +1,22 @@
+.DS_Store
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+.swiftpm/
+.idea/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+# Local secrets / auth — never commit
+.env
+.env.*
+**/auth.json
+**/*credentials*
+*.p12
+*.cer
+*.mobileprovision

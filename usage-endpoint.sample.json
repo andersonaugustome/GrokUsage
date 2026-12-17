@@ -1,0 +1,13 @@
+{
+  "planName": "Premium",
+  "renewsAt": "2027-01-05T00:00:00Z",
+  "totalPercentUsed": 61,
+  "resetsAt": "2026-12-20T02:00:00Z",
+  "categories": [
+    { "id": "imagine", "name": "Imagine", "percent": 45 },
+    { "id": "grok-bot", "name": "Grok Bot", "percent": 7 },
+    { "id": "grok-build", "name": "Grok Build", "percent": 5 },
+    { "id": "chat", "name": "Chat", "percent": 3 },
+    { "id": "voice", "name": "Voice", "percent": 1, "colorHex": "#29CCF0" }
+  ]
+}

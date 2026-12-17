@@ -1,0 +1,696 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0006BF341363D52154F1B968 /* Shared/Intents/RefreshUsageIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A604D94935C10EF5E801F16 /* Shared/Intents/RefreshUsageIntent.swift */; };
+		019878DD87ECE09A3C50AC44 /* Shared/Views/CategoryBreakdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A58589FC0CF21C5EC1B74F /* Shared/Views/CategoryBreakdown.swift */; };
+		02362770EA863E0BB33B14C3 /* Shared/Theme/UsagePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0AB084E2D18EF7BA68E6DD9 /* Shared/Theme/UsagePalette.swift */; };
+		0379A2C70BE820EBD2CAFF67 /* Shared/Views/SegmentedUsageBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03312F21C6AF288595EEFCCD /* Shared/Views/SegmentedUsageBar.swift */; };
+		1165EBA5D6CD33A0083D4F59 /* Shared/Views/SegmentedRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B45789A57A4DFDEA39FA6CB /* Shared/Views/SegmentedRing.swift */; };
+		1AF3506CDF5D75F557851FD4 /* Shared/Providers/UsageRefreshService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D550C1A7E9AC33C511666BE5 /* Shared/Providers/UsageRefreshService.swift */; };
+		2B860138F4AD3EDAF1FAB12B /* Shared/Views/PercentReadout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ADDA5F63114691EA902287C /* Shared/Views/PercentReadout.swift */; };
+		2BBFE97851E8CA6D879F960E /* GrokUsage/Settings/SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 620DCFC112CB6E5F976479EA /* GrokUsage/Settings/SignInView.swift */; };
+		2BDC9759FBC77290874F1177 /* Shared/Models/WeeklyUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2FEDEFA65239430D102AD1 /* Shared/Models/WeeklyUsage.swift */; };
+		2CF35818C00CFCEEB5A03FE6 /* GrokUsage/MenuBar/PopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6FA43860ACEF38A90900363 /* GrokUsage/MenuBar/PopoverView.swift */; };
+		322AE54C6EA0E17FE3149CA6 /* Shared/Models/AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB40D85715BA02456E94AAE /* Shared/Models/AppSettings.swift */; };
+		388DB59754918E74D0F47D67 /* Shared/Views/CategoryBreakdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A58589FC0CF21C5EC1B74F /* Shared/Views/CategoryBreakdown.swift */; };
+		40D6B52440492C635CE3D690 /* GrokUsage/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C020A01521A0EC6C52104B3C /* GrokUsage/Assets.xcassets */; };
+		426B70791FD16E18958BCFB6 /* GrokUsage/Settings/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B45C429F88EFCA3CD47E11 /* GrokUsage/Settings/SettingsView.swift */; };
+		42D0660F6003D925591FC809 /* Shared/Providers/MockUsageProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31AE435D10B69B76EA0A727 /* Shared/Providers/MockUsageProvider.swift */; };
+		4413521AD97E7359EB176A20 /* Shared/Intents/RefreshUsageIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A604D94935C10EF5E801F16 /* Shared/Intents/RefreshUsageIntent.swift */; };
+		4517908902050D48C30B4EFF /* Shared/Cache/UsageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E3262DC50D23AECCABD6897 /* Shared/Cache/UsageCache.swift */; };
+		4BAFBA8BCC972D8652FDD300 /* Shared/Providers/UsageProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57472CF30F6D7A084D318FA7 /* Shared/Providers/UsageProvider.swift */; };
+		509085A9D5174A04566CAB47 /* Shared/Theme/UsagePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0AB084E2D18EF7BA68E6DD9 /* Shared/Theme/UsagePalette.swift */; };
+		56B4ACD69BAA4EB6E41E3F60 /* Shared/Providers/MockUsageProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31AE435D10B69B76EA0A727 /* Shared/Providers/MockUsageProvider.swift */; };
+		5AD4AC0FFA4942127682457A /* GrokUsage/ViewModels/UsageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 954490E1CC9646AEFAB70F77 /* GrokUsage/ViewModels/UsageViewModel.swift */; };
+		5F9C6E92F9F14ECBC1CF97B1 /* Shared/Models/AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB40D85715BA02456E94AAE /* Shared/Models/AppSettings.swift */; };
+		65C89518A8135F8D7BFE538F /* Shared/Security/SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CE001BD933E1B6B947B14EE /* Shared/Security/SessionStore.swift */; };
+		6D233B2225F3508C6F891F40 /* Shared/Theme/GlassChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B8622EF959790E8C653171 /* Shared/Theme/GlassChrome.swift */; };
+		6FCCA6B0CA06A1C6E6336B45 /* Shared/Providers/UsageRefreshService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D550C1A7E9AC33C511666BE5 /* Shared/Providers/UsageRefreshService.swift */; };
+		758AF089E2852BCCC15BA0A8 /* Shared/Models/WeeklyUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2FEDEFA65239430D102AD1 /* Shared/Models/WeeklyUsage.swift */; };
+		7BB4B90A6DE706D06984F4E5 /* Shared/Support/AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C18E4825577342F84BCDCF8 /* Shared/Support/AppGroup.swift */; };
+		7BFBD656A4D62B217B321881 /* GrokUsageWidget/UsageTimelineProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F293A405E037C83884AA8DB9 /* GrokUsageWidget/UsageTimelineProvider.swift */; };
+		7D4C63CBDD07F7CB57524B7D /* Shared/Providers/UsageProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57472CF30F6D7A084D318FA7 /* Shared/Providers/UsageProvider.swift */; };
+		819448ED0962F240C43CBB4D /* Shared/Cache/UsageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E3262DC50D23AECCABD6897 /* Shared/Cache/UsageCache.swift */; };
+		87224441C02244396B1DB7A7 /* GrokUsageWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 45A86EEEC3D69EC29C84CDD4 /* GrokUsageWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8765730EB5FE72457C1002D8 /* Shared/Providers/LiveUsageProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C02768B2B2327A790F1378 /* Shared/Providers/LiveUsageProvider.swift */; };
+		8AFA64AD5DBB9BD7FFA9C713 /* GrokUsageWidget/GrokUsageWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5137F64F0277C26B322DDE /* GrokUsageWidget/GrokUsageWidgetBundle.swift */; };
+		8D09B3481EA3265B385AA114 /* Shared/Models/UsageSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A63EC3793FD799D5473442 /* Shared/Models/UsageSnapshot.swift */; };
+		96C143731D9E536F14FC153E /* Shared/Providers/LiveUsageProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C02768B2B2327A790F1378 /* Shared/Providers/LiveUsageProvider.swift */; };
+		992D924DECA19FD43EBEDBF1 /* GrokUsage/ViewModels/SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D02B34B824DB053525FCC33 /* GrokUsage/ViewModels/SettingsStore.swift */; };
+		99C7DB5DD6FB851E03F89B7A /* GrokUsage/MenuBar/WindowChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26BBA16381CA123470E4CEF7 /* GrokUsage/MenuBar/WindowChrome.swift */; };
+		9BF14947A6F0C04462286D98 /* Shared/Security/SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CE001BD933E1B6B947B14EE /* Shared/Security/SessionStore.swift */; };
+		B1131894D409ABD62C66AC78 /* Shared/Notifications/UsageNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27712366D8249C371E35D398 /* Shared/Notifications/UsageNotifier.swift */; };
+		B53B8F271830352CE6FCBB6C /* Shared/Views/SegmentedUsageBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03312F21C6AF288595EEFCCD /* Shared/Views/SegmentedUsageBar.swift */; };
+		BC1804736DCB82E03E59F17F /* Shared/Theme/GlassChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B8622EF959790E8C653171 /* Shared/Theme/GlassChrome.swift */; };
+		BCEC9C9ED36A9D29F84DE596 /* GrokUsage/GrokUsageApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F030297BD120155735DDF0E3 /* GrokUsage/GrokUsageApp.swift */; };
+		C09EB51495D6C43950E9DFC3 /* Shared/Providers/UsageDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B043DC9AFBC2A227DF32342 /* Shared/Providers/UsageDecoder.swift */; };
+		C4013D433F014BA26530BF48 /* GrokUsageWidget/WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABD68351E0E0633396E2E97D /* GrokUsageWidget/WidgetViews.swift */; };
+		C5337E41C5BB3382AC8F00A5 /* Shared/Views/UsageEmptyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FC6BB818205D4BB0D8B6FC /* Shared/Views/UsageEmptyState.swift */; };
+		C6E12590CCF515A384B5825A /* GrokUsage/MenuBar/MenuBarLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 454A5356D14773B88CBA6B04 /* GrokUsage/MenuBar/MenuBarLabel.swift */; };
+		C6F62C2234F88637AE88B660 /* Shared/Views/SegmentedRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B45789A57A4DFDEA39FA6CB /* Shared/Views/SegmentedRing.swift */; };
+		CD5014A7E2EF280950CE4DF9 /* Shared/Views/UsageEmptyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FC6BB818205D4BB0D8B6FC /* Shared/Views/UsageEmptyState.swift */; };
+		CED7875C426745AAC377ED26 /* Shared/Notifications/UsageNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27712366D8249C371E35D398 /* Shared/Notifications/UsageNotifier.swift */; };
+		D5073452D093DDAA1CB4B3BC /* Shared/Support/AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C18E4825577342F84BCDCF8 /* Shared/Support/AppGroup.swift */; };
+		D5075E7C21B4E1B33995E880 /* Shared/Models/UsageSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A63EC3793FD799D5473442 /* Shared/Models/UsageSnapshot.swift */; };
+		D8896A416AA41641DCC8E46B /* Shared/Providers/UsageDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B043DC9AFBC2A227DF32342 /* Shared/Providers/UsageDecoder.swift */; };
+		E9A50FA20F5F77505D2A4E38 /* Shared/Views/PercentReadout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ADDA5F63114691EA902287C /* Shared/Views/PercentReadout.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C2E15F8829B33D0E1B47FF77 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 847341FEC9953793A5FFA4EC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C3D913F3469F3AA7AFAEEF0F;
+			remoteInfo = GrokUsageWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F5B9EC8D279D8D7DA35E5A59 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				87224441C02244396B1DB7A7 /* GrokUsageWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03312F21C6AF288595EEFCCD /* Shared/Views/SegmentedUsageBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Views/SegmentedUsageBar.swift; sourceTree = "<group>"; };
+		26BBA16381CA123470E4CEF7 /* GrokUsage/MenuBar/WindowChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsage/MenuBar/WindowChrome.swift; sourceTree = "<group>"; };
+		27712366D8249C371E35D398 /* Shared/Notifications/UsageNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Notifications/UsageNotifier.swift; sourceTree = "<group>"; };
+		3ADDA5F63114691EA902287C /* Shared/Views/PercentReadout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Views/PercentReadout.swift; sourceTree = "<group>"; };
+		3B45789A57A4DFDEA39FA6CB /* Shared/Views/SegmentedRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Views/SegmentedRing.swift; sourceTree = "<group>"; };
+		3C18E4825577342F84BCDCF8 /* Shared/Support/AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Support/AppGroup.swift; sourceTree = "<group>"; };
+		3FEF2C0D13F06D3466F6F3AE /* GrokUsage.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GrokUsage.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		42B8622EF959790E8C653171 /* Shared/Theme/GlassChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Theme/GlassChrome.swift; sourceTree = "<group>"; };
+		454A5356D14773B88CBA6B04 /* GrokUsage/MenuBar/MenuBarLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsage/MenuBar/MenuBarLabel.swift; sourceTree = "<group>"; };
+		45A86EEEC3D69EC29C84CDD4 /* GrokUsageWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GrokUsageWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4998206855989E752E142EC0 /* GrokUsage/GrokUsage.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GrokUsage/GrokUsage.entitlements; sourceTree = "<group>"; };
+		4F2FEDEFA65239430D102AD1 /* Shared/Models/WeeklyUsage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Models/WeeklyUsage.swift; sourceTree = "<group>"; };
+		57472CF30F6D7A084D318FA7 /* Shared/Providers/UsageProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Providers/UsageProvider.swift; sourceTree = "<group>"; };
+		5CE001BD933E1B6B947B14EE /* Shared/Security/SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Security/SessionStore.swift; sourceTree = "<group>"; };
+		5D5137F64F0277C26B322DDE /* GrokUsageWidget/GrokUsageWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsageWidget/GrokUsageWidgetBundle.swift; sourceTree = "<group>"; };
+		620DCFC112CB6E5F976479EA /* GrokUsage/Settings/SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsage/Settings/SignInView.swift; sourceTree = "<group>"; };
+		6A604D94935C10EF5E801F16 /* Shared/Intents/RefreshUsageIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Intents/RefreshUsageIntent.swift; sourceTree = "<group>"; };
+		77C02768B2B2327A790F1378 /* Shared/Providers/LiveUsageProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Providers/LiveUsageProvider.swift; sourceTree = "<group>"; };
+		8B043DC9AFBC2A227DF32342 /* Shared/Providers/UsageDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Providers/UsageDecoder.swift; sourceTree = "<group>"; };
+		8E3262DC50D23AECCABD6897 /* Shared/Cache/UsageCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Cache/UsageCache.swift; sourceTree = "<group>"; };
+		8FB40D85715BA02456E94AAE /* Shared/Models/AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Models/AppSettings.swift; sourceTree = "<group>"; };
+		90FC6BB818205D4BB0D8B6FC /* Shared/Views/UsageEmptyState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Views/UsageEmptyState.swift; sourceTree = "<group>"; };
+		954490E1CC9646AEFAB70F77 /* GrokUsage/ViewModels/UsageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsage/ViewModels/UsageViewModel.swift; sourceTree = "<group>"; };
+		9818D828F5E5919FB8595BA0 /* GrokUsageWidget/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = GrokUsageWidget/Info.plist; sourceTree = "<group>"; };
+		9D02B34B824DB053525FCC33 /* GrokUsage/ViewModels/SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsage/ViewModels/SettingsStore.swift; sourceTree = "<group>"; };
+		A7A63EC3793FD799D5473442 /* Shared/Models/UsageSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Models/UsageSnapshot.swift; sourceTree = "<group>"; };
+		ABA6C72D7FBFC7F594202C71 /* GrokUsageWidget/GrokUsageWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GrokUsageWidget/GrokUsageWidget.entitlements; sourceTree = "<group>"; };
+		ABD68351E0E0633396E2E97D /* GrokUsageWidget/WidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsageWidget/WidgetViews.swift; sourceTree = "<group>"; };
+		C020A01521A0EC6C52104B3C /* GrokUsage/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = GrokUsage/Assets.xcassets; sourceTree = "<group>"; };
+		C0AB084E2D18EF7BA68E6DD9 /* Shared/Theme/UsagePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Theme/UsagePalette.swift; sourceTree = "<group>"; };
+		C31AE435D10B69B76EA0A727 /* Shared/Providers/MockUsageProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Providers/MockUsageProvider.swift; sourceTree = "<group>"; };
+		C6FA43860ACEF38A90900363 /* GrokUsage/MenuBar/PopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsage/MenuBar/PopoverView.swift; sourceTree = "<group>"; };
+		D550C1A7E9AC33C511666BE5 /* Shared/Providers/UsageRefreshService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Providers/UsageRefreshService.swift; sourceTree = "<group>"; };
+		E4A58589FC0CF21C5EC1B74F /* Shared/Views/CategoryBreakdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Views/CategoryBreakdown.swift; sourceTree = "<group>"; };
+		F030297BD120155735DDF0E3 /* GrokUsage/GrokUsageApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsage/GrokUsageApp.swift; sourceTree = "<group>"; };
+		F293A405E037C83884AA8DB9 /* GrokUsageWidget/UsageTimelineProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsageWidget/UsageTimelineProvider.swift; sourceTree = "<group>"; };
+		F5B45C429F88EFCA3CD47E11 /* GrokUsage/Settings/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokUsage/Settings/SettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		396B2C7E64AB8099A934A273 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		47108F0C74D315B56AAE5D4F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B13AEE17F935C04EDF06B4D /* GrokUsage */ = {
+			isa = PBXGroup;
+			children = (
+				736F4D4E1EF90819B64ACE9A /* MenuBar */,
+				53230F380C94FBE642F9D972 /* Settings */,
+				4183F908AF8AB63A20327867 /* ViewModels */,
+				F030297BD120155735DDF0E3 /* GrokUsage/GrokUsageApp.swift */,
+				C020A01521A0EC6C52104B3C /* GrokUsage/Assets.xcassets */,
+				4998206855989E752E142EC0 /* GrokUsage/GrokUsage.entitlements */,
+			);
+			name = GrokUsage;
+			sourceTree = "<group>";
+		};
+		171D6C198AE40ED4A040BB61 /* GrokUsage */ = {
+			isa = PBXGroup;
+			children = (
+				89600F1586D8B75E6BEC7B40 /* Shared */,
+				0B13AEE17F935C04EDF06B4D /* GrokUsage */,
+				2E2E6F868D97EDC6685374F1 /* GrokUsageWidget */,
+				27376E0C7D98A85EF39644D5 /* Products */,
+			);
+			name = GrokUsage;
+			sourceTree = "<group>";
+		};
+		1FEC23EED48A8B11D9C0700C /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				6A604D94935C10EF5E801F16 /* Shared/Intents/RefreshUsageIntent.swift */,
+			);
+			name = Intents;
+			sourceTree = "<group>";
+		};
+		27376E0C7D98A85EF39644D5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3FEF2C0D13F06D3466F6F3AE /* GrokUsage.app */,
+				45A86EEEC3D69EC29C84CDD4 /* GrokUsageWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		278FF3E40B4A8E93919B68B1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8FB40D85715BA02456E94AAE /* Shared/Models/AppSettings.swift */,
+				A7A63EC3793FD799D5473442 /* Shared/Models/UsageSnapshot.swift */,
+				4F2FEDEFA65239430D102AD1 /* Shared/Models/WeeklyUsage.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		2C8843028AF3176F5481FD02 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				27712366D8249C371E35D398 /* Shared/Notifications/UsageNotifier.swift */,
+			);
+			name = Notifications;
+			sourceTree = "<group>";
+		};
+		2E2E6F868D97EDC6685374F1 /* GrokUsageWidget */ = {
+			isa = PBXGroup;
+			children = (
+				5D5137F64F0277C26B322DDE /* GrokUsageWidget/GrokUsageWidgetBundle.swift */,
+				F293A405E037C83884AA8DB9 /* GrokUsageWidget/UsageTimelineProvider.swift */,
+				ABD68351E0E0633396E2E97D /* GrokUsageWidget/WidgetViews.swift */,
+				9818D828F5E5919FB8595BA0 /* GrokUsageWidget/Info.plist */,
+				ABA6C72D7FBFC7F594202C71 /* GrokUsageWidget/GrokUsageWidget.entitlements */,
+			);
+			name = GrokUsageWidget;
+			sourceTree = "<group>";
+		};
+		3D6BEE5BD7C565F5040D3579 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E4A58589FC0CF21C5EC1B74F /* Shared/Views/CategoryBreakdown.swift */,
+				3ADDA5F63114691EA902287C /* Shared/Views/PercentReadout.swift */,
+				3B45789A57A4DFDEA39FA6CB /* Shared/Views/SegmentedRing.swift */,
+				03312F21C6AF288595EEFCCD /* Shared/Views/SegmentedUsageBar.swift */,
+				90FC6BB818205D4BB0D8B6FC /* Shared/Views/UsageEmptyState.swift */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		3E4D4EED1AE4726D094E8172 /* Cache */ = {
+			isa = PBXGroup;
+			children = (
+				8E3262DC50D23AECCABD6897 /* Shared/Cache/UsageCache.swift */,
+			);
+			name = Cache;
+			sourceTree = "<group>";
+		};
+		4183F908AF8AB63A20327867 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				9D02B34B824DB053525FCC33 /* GrokUsage/ViewModels/SettingsStore.swift */,
+				954490E1CC9646AEFAB70F77 /* GrokUsage/ViewModels/UsageViewModel.swift */,
+			);
+			name = ViewModels;
+			sourceTree = "<group>";
+		};
+		53230F380C94FBE642F9D972 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				F5B45C429F88EFCA3CD47E11 /* GrokUsage/Settings/SettingsView.swift */,
+				620DCFC112CB6E5F976479EA /* GrokUsage/Settings/SignInView.swift */,
+			);
+			name = Settings;
+			sourceTree = "<group>";
+		};
+		736F4D4E1EF90819B64ACE9A /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				454A5356D14773B88CBA6B04 /* GrokUsage/MenuBar/MenuBarLabel.swift */,
+				C6FA43860ACEF38A90900363 /* GrokUsage/MenuBar/PopoverView.swift */,
+				26BBA16381CA123470E4CEF7 /* GrokUsage/MenuBar/WindowChrome.swift */,
+			);
+			name = MenuBar;
+			sourceTree = "<group>";
+		};
+		7B5A610C01FBCB2AC128B48E /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				5CE001BD933E1B6B947B14EE /* Shared/Security/SessionStore.swift */,
+			);
+			name = Security;
+			sourceTree = "<group>";
+		};
+		89600F1586D8B75E6BEC7B40 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				3E4D4EED1AE4726D094E8172 /* Cache */,
+				1FEC23EED48A8B11D9C0700C /* Intents */,
+				278FF3E40B4A8E93919B68B1 /* Models */,
+				2C8843028AF3176F5481FD02 /* Notifications */,
+				9EDF296FDBF05F78559FB388 /* Providers */,
+				7B5A610C01FBCB2AC128B48E /* Security */,
+				D3569826263F571BD0FED4FC /* Support */,
+				CAC7552E8AB2F84789785E93 /* Theme */,
+				3D6BEE5BD7C565F5040D3579 /* Views */,
+			);
+			name = Shared;
+			sourceTree = "<group>";
+		};
+		9EDF296FDBF05F78559FB388 /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				77C02768B2B2327A790F1378 /* Shared/Providers/LiveUsageProvider.swift */,
+				C31AE435D10B69B76EA0A727 /* Shared/Providers/MockUsageProvider.swift */,
+				8B043DC9AFBC2A227DF32342 /* Shared/Providers/UsageDecoder.swift */,
+				57472CF30F6D7A084D318FA7 /* Shared/Providers/UsageProvider.swift */,
+				D550C1A7E9AC33C511666BE5 /* Shared/Providers/UsageRefreshService.swift */,
+			);
+			name = Providers;
+			sourceTree = "<group>";
+		};
+		CAC7552E8AB2F84789785E93 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				42B8622EF959790E8C653171 /* Shared/Theme/GlassChrome.swift */,
+				C0AB084E2D18EF7BA68E6DD9 /* Shared/Theme/UsagePalette.swift */,
+			);
+			name = Theme;
+			sourceTree = "<group>";
+		};
+		D3569826263F571BD0FED4FC /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				3C18E4825577342F84BCDCF8 /* Shared/Support/AppGroup.swift */,
+			);
+			name = Support;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5AA1BEDB49CA33855BC85B12 /* GrokUsage */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4157D42522F2B99046CC45ED /* Build configuration list for PBXNativeTarget "GrokUsage" */;
+			buildPhases = (
+				A2FC36C4DE74A53DE1BF8474 /* Sources */,
+				396B2C7E64AB8099A934A273 /* Frameworks */,
+				3EC5436DE562BF12DCAAA06F /* Resources */,
+				F5B9EC8D279D8D7DA35E5A59 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E14DB9D2C31B2C9C1DA93005 /* PBXTargetDependency */,
+			);
+			name = GrokUsage;
+			productName = GrokUsage;
+			productReference = 3FEF2C0D13F06D3466F6F3AE /* GrokUsage.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C3D913F3469F3AA7AFAEEF0F /* GrokUsageWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 64E3FEAE626F1EDFC24FE551 /* Build configuration list for PBXNativeTarget "GrokUsageWidget" */;
+			buildPhases = (
+				60BB4FB7FC6554D0B9CBF142 /* Sources */,
+				47108F0C74D315B56AAE5D4F /* Frameworks */,
+				BEECBDA996C434A7D6C04CE7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GrokUsageWidget;
+			productName = GrokUsageWidget;
+			productReference = 45A86EEEC3D69EC29C84CDD4 /* GrokUsageWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		847341FEC9953793A5FFA4EC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					5AA1BEDB49CA33855BC85B12 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					C3D913F3469F3AA7AFAEEF0F = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 1B9DAA1375A387B9D21031EF /* Build configuration list for PBXProject "GrokUsage" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 171D6C198AE40ED4A040BB61 /* GrokUsage */;
+			productRefGroup = 27376E0C7D98A85EF39644D5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5AA1BEDB49CA33855BC85B12 /* GrokUsage */,
+				C3D913F3469F3AA7AFAEEF0F /* GrokUsageWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3EC5436DE562BF12DCAAA06F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40D6B52440492C635CE3D690 /* GrokUsage/Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEECBDA996C434A7D6C04CE7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		60BB4FB7FC6554D0B9CBF142 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				819448ED0962F240C43CBB4D /* Shared/Cache/UsageCache.swift in Sources */,
+				0006BF341363D52154F1B968 /* Shared/Intents/RefreshUsageIntent.swift in Sources */,
+				5F9C6E92F9F14ECBC1CF97B1 /* Shared/Models/AppSettings.swift in Sources */,
+				D5075E7C21B4E1B33995E880 /* Shared/Models/UsageSnapshot.swift in Sources */,
+				758AF089E2852BCCC15BA0A8 /* Shared/Models/WeeklyUsage.swift in Sources */,
+				CED7875C426745AAC377ED26 /* Shared/Notifications/UsageNotifier.swift in Sources */,
+				96C143731D9E536F14FC153E /* Shared/Providers/LiveUsageProvider.swift in Sources */,
+				56B4ACD69BAA4EB6E41E3F60 /* Shared/Providers/MockUsageProvider.swift in Sources */,
+				D8896A416AA41641DCC8E46B /* Shared/Providers/UsageDecoder.swift in Sources */,
+				7D4C63CBDD07F7CB57524B7D /* Shared/Providers/UsageProvider.swift in Sources */,
+				1AF3506CDF5D75F557851FD4 /* Shared/Providers/UsageRefreshService.swift in Sources */,
+				9BF14947A6F0C04462286D98 /* Shared/Security/SessionStore.swift in Sources */,
+				D5073452D093DDAA1CB4B3BC /* Shared/Support/AppGroup.swift in Sources */,
+				6D233B2225F3508C6F891F40 /* Shared/Theme/GlassChrome.swift in Sources */,
+				02362770EA863E0BB33B14C3 /* Shared/Theme/UsagePalette.swift in Sources */,
+				388DB59754918E74D0F47D67 /* Shared/Views/CategoryBreakdown.swift in Sources */,
+				2B860138F4AD3EDAF1FAB12B /* Shared/Views/PercentReadout.swift in Sources */,
+				1165EBA5D6CD33A0083D4F59 /* Shared/Views/SegmentedRing.swift in Sources */,
+				0379A2C70BE820EBD2CAFF67 /* Shared/Views/SegmentedUsageBar.swift in Sources */,
+				C5337E41C5BB3382AC8F00A5 /* Shared/Views/UsageEmptyState.swift in Sources */,
+				8AFA64AD5DBB9BD7FFA9C713 /* GrokUsageWidget/GrokUsageWidgetBundle.swift in Sources */,
+				7BFBD656A4D62B217B321881 /* GrokUsageWidget/UsageTimelineProvider.swift in Sources */,
+				C4013D433F014BA26530BF48 /* GrokUsageWidget/WidgetViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2FC36C4DE74A53DE1BF8474 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4517908902050D48C30B4EFF /* Shared/Cache/UsageCache.swift in Sources */,
+				4413521AD97E7359EB176A20 /* Shared/Intents/RefreshUsageIntent.swift in Sources */,
+				322AE54C6EA0E17FE3149CA6 /* Shared/Models/AppSettings.swift in Sources */,
+				8D09B3481EA3265B385AA114 /* Shared/Models/UsageSnapshot.swift in Sources */,
+				2BDC9759FBC77290874F1177 /* Shared/Models/WeeklyUsage.swift in Sources */,
+				B1131894D409ABD62C66AC78 /* Shared/Notifications/UsageNotifier.swift in Sources */,
+				8765730EB5FE72457C1002D8 /* Shared/Providers/LiveUsageProvider.swift in Sources */,
+				42D0660F6003D925591FC809 /* Shared/Providers/MockUsageProvider.swift in Sources */,
+				C09EB51495D6C43950E9DFC3 /* Shared/Providers/UsageDecoder.swift in Sources */,
+				4BAFBA8BCC972D8652FDD300 /* Shared/Providers/UsageProvider.swift in Sources */,
+				6FCCA6B0CA06A1C6E6336B45 /* Shared/Providers/UsageRefreshService.swift in Sources */,
+				65C89518A8135F8D7BFE538F /* Shared/Security/SessionStore.swift in Sources */,
+				7BB4B90A6DE706D06984F4E5 /* Shared/Support/AppGroup.swift in Sources */,
+				BC1804736DCB82E03E59F17F /* Shared/Theme/GlassChrome.swift in Sources */,
+				509085A9D5174A04566CAB47 /* Shared/Theme/UsagePalette.swift in Sources */,
+				019878DD87ECE09A3C50AC44 /* Shared/Views/CategoryBreakdown.swift in Sources */,
+				E9A50FA20F5F77505D2A4E38 /* Shared/Views/PercentReadout.swift in Sources */,
+				C6F62C2234F88637AE88B660 /* Shared/Views/SegmentedRing.swift in Sources */,
+				B53B8F271830352CE6FCBB6C /* Shared/Views/SegmentedUsageBar.swift in Sources */,
+				CD5014A7E2EF280950CE4DF9 /* Shared/Views/UsageEmptyState.swift in Sources */,
+				BCEC9C9ED36A9D29F84DE596 /* GrokUsage/GrokUsageApp.swift in Sources */,
+				C6E12590CCF515A384B5825A /* GrokUsage/MenuBar/MenuBarLabel.swift in Sources */,
+				2CF35818C00CFCEEB5A03FE6 /* GrokUsage/MenuBar/PopoverView.swift in Sources */,
+				99C7DB5DD6FB851E03F89B7A /* GrokUsage/MenuBar/WindowChrome.swift in Sources */,
+				426B70791FD16E18958BCFB6 /* GrokUsage/Settings/SettingsView.swift in Sources */,
+				2BBFE97851E8CA6D879F960E /* GrokUsage/Settings/SignInView.swift in Sources */,
+				992D924DECA19FD43EBEDBF1 /* GrokUsage/ViewModels/SettingsStore.swift in Sources */,
+				5AD4AC0FFA4942127682457A /* GrokUsage/ViewModels/UsageViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E14DB9D2C31B2C9C1DA93005 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C3D913F3469F3AA7AFAEEF0F /* GrokUsageWidget */;
+			targetProxy = C2E15F8829B33D0E1B47FF77 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5E6BC9B71CA1C0005B559848 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = GrokUsageWidget/GrokUsageWidget.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J9R65GG764;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GrokUsageWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Grok Usage";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grokusage.GrokUsage.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		74E4BF47FA5E36FAC761409C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C01026E2A08E3BD5CD0CCF99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GrokUsage/GrokUsage.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J9R65GG764;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = GrokUsage;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Grok sign-in may verify this Mac on the local network to complete a secure login.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grokusage.GrokUsage;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		E4D49A79FE9424562B3B3146 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GrokUsage/GrokUsage.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J9R65GG764;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = GrokUsage;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Grok sign-in may verify this Mac on the local network to complete a secure login.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grokusage.GrokUsage;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		FB536C7FC61CEADE130D9BD5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		FFF0C2EE701F17AB6E7E5410 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = GrokUsageWidget/GrokUsageWidget.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J9R65GG764;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GrokUsageWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Grok Usage";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grokusage.GrokUsage.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B9DAA1375A387B9D21031EF /* Build configuration list for PBXProject "GrokUsage" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74E4BF47FA5E36FAC761409C /* Debug */,
+				FB536C7FC61CEADE130D9BD5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4157D42522F2B99046CC45ED /* Build configuration list for PBXNativeTarget "GrokUsage" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01026E2A08E3BD5CD0CCF99 /* Debug */,
+				E4D49A79FE9424562B3B3146 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		64E3FEAE626F1EDFC24FE551 /* Build configuration list for PBXNativeTarget "GrokUsageWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FFF0C2EE701F17AB6E7E5410 /* Debug */,
+				5E6BC9B71CA1C0005B559848 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 847341FEC9953793A5FFA4EC /* Project object */;
+}
